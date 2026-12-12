@@ -120,7 +120,7 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://www.social-searcher.com/">Social Searcher</a></li>
  <li><a href="https://github.com/Alfredredbird/tookie-osint">Tookie-OSINT</a></li>
  <li><a href="https://unavatar.io/#/">UnAvatar</a></li>
- <li><a href="https://usersearch.org/">Usersearch</a></li>
+ <li><a href="https://usersearch.com/">UserSearch</a> — Premium OSINT sources in one platform, with username, email and phone searches, case organisation and reports. Some username searches work without an account; full platform access requires an account and premium data is paid.</li>
  <li><a href="https://www.user-searcher.com/">User Searcher</a></li>
  <li><a href="https://whatsmyname.app/">WhatsMyName</a></li>
  <li><a href="https://github.com/C3n7ral051nt4g3ncy/WhatsMyName-Python">WhatsMyName Python</a></li>
