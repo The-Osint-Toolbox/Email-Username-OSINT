@@ -21,6 +21,7 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://dehashed.com/">Dehashed</a></li> 
  <li><a href="https://github.com/piaolin/DetectDee">DetectDee</a></li>
  <li><a href="https://digitalfootprintcheck.com/free-checker.html">Digital Footprint Check</a></li>
+ <li><a href="https://github.com/legitbizXYZ/doxxx">doxxx</a></li>
  <li><a href="https://centralops.net/co/emaildossier.aspx">Email Dossier</a></li>
  <li><a href="https://tools.emailhippo.com/">Email Hippo</a></li>
  <li><a href="https://emailrep.io/">Email Rep</a></li>
@@ -94,6 +95,7 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://github.com/OSINTI4L/cupidcr4wl">CupidCr4wl</a></li>
  <li><a href="https://cylect.io/">Cylect</a></li> 
  <li><a href="https://github.com/piaolin/DetectDee">DetectDee</a></li>
+ <li><a href="https://github.com/legitbizXYZ/doxxx">doxxx</a></li>
  <li><a href="https://github.com/tingirifistik/Watson">Dr Watson</a></li>
  <li><a href="https://ghintel.secrets.ninja/">Ghintel</a></li>
  <li><a href="https://github.com/C3n7ral051nt4g3ncy/HandleHawk">HandleHawk</a></li>
