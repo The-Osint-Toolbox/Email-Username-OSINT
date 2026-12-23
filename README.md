@@ -76,8 +76,8 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://thatsthem.com/">That's Them</a></li>
  <li><a href="https://tracefind.info/">TraceFind</a></li>
  <li><a href="https://www.vedbex.com/tools/email2skype">Vedbex</a></li>
- <li><a href="https://whoisology.com/email/">Whoisology</a></li>
  <li><a href="https://whoisfreaks.com/tools/whois/reverse/search">WhoisFreaks</a></li>
+ <li><a href="https://whoisology.com/email/">Whoisology</a></li>
  <li><a href="https://www.whoxy.com/">Whoxy</a></li>
  <li><a href="https://github.com/TermuxHackz/X-osint">X-OSINT</a></li>
  <lI><a href="https://github.com/N0rz3/Zehef">Zehef</a></lI>
