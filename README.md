@@ -61,6 +61,7 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://osint.industries/">Osint Industries</a></li>
  <li><a href="https://platform.osintquest.pl/">OSINT Quest</a></li>
  <li><a href="https://osint.rocks/">OSINT-Rocks</a></li>
+ <li><a href="https://osint.sx/">OSINT.SX</a></li>
  <li><a href="https://www.peekyou.com/">Peek You</a></li>
  <li><a href="https://pi-recon.streamlit.app/">Pi-Recon</a></li>
  <li><a href="https://github.com/jakecreps/poastal">Postal</a></li>
@@ -118,6 +119,7 @@ Email & Username OSINT have many crossovers due to the methodology of say, using
  <li><a href="https://useopsis.com/">Opsis</a></li>
  <li><a href="https://platform.osintquest.pl/">OSINT Quest</a></li>
  <li><a href="https://osint.rocks/">OSINT-Rocks</a></li>
+ <li><a href="https://osint.sx/">OSINT.SX</a></li>
  <li><a href="https://www.peekyou.com/">Peek You</a></li>
  <li><a href="https://apps.apple.com/gb/app/phantom-finder-username-search/id6736408372">Phantom Finder (iOS)</a></li>
  <li><a href="https://pi-recon.streamlit.app/">Pi-Recon</a></li>
